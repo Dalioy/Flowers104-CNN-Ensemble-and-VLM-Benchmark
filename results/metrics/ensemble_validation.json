@@ -1,0 +1,90 @@
+{
+  "config": {
+    "members": [
+      {
+        "name": "custom_cnn",
+        "path": "/kaggle/working/Flower-Classification/checkpoints/custom_cnn/bec1c25f5c1d/best.pt",
+        "config": {
+          "model": "custom_cnn",
+          "pretrained": false,
+          "augmentation": false,
+          "lr": 0.001,
+          "dropout": 0.35,
+          "batch_size": 32,
+          "epochs": 30,
+          "seed": 42,
+          "fine_tune": false,
+          "image_size": 224,
+          "init_from_checkpoint": null,
+          "transform_input": null
+        },
+        "exp_id": "bec1c25f5c1d"
+      },
+      {
+        "name": "vgg16",
+        "path": "/kaggle/working/Flower-Classification/checkpoints/vgg16/abeb59870367/best.pt",
+        "config": {
+          "model": "vgg16",
+          "pretrained": true,
+          "augmentation": true,
+          "lr": 0.0001,
+          "dropout": 0.4,
+          "batch_size": 32,
+          "epochs": 12,
+          "seed": 42,
+          "fine_tune": true,
+          "image_size": 224,
+          "init_from_checkpoint": "/kaggle/working/Flower-Classification/checkpoints/vgg16/e6f8409520c8/best.pt",
+          "transform_input": null
+        },
+        "exp_id": "abeb59870367"
+      },
+      {
+        "name": "resnet50",
+        "path": "/kaggle/working/Flower-Classification/checkpoints/resnet50/fc0f2e2d96eb/best.pt",
+        "config": {
+          "model": "resnet50",
+          "pretrained": true,
+          "augmentation": true,
+          "lr": 0.0001,
+          "dropout": 0.3,
+          "batch_size": 32,
+          "epochs": 12,
+          "seed": 42,
+          "fine_tune": true,
+          "image_size": 224,
+          "init_from_checkpoint": "/kaggle/working/Flower-Classification/checkpoints/resnet50/6a554c95fac7/best.pt",
+          "transform_input": null
+        },
+        "exp_id": "fc0f2e2d96eb"
+      },
+      {
+        "name": "googlenet",
+        "path": "/kaggle/working/Flower-Classification/checkpoints/googlenet/00bb776f8316/best.pt",
+        "config": {
+          "model": "googlenet",
+          "pretrained": true,
+          "augmentation": true,
+          "lr": 0.0001,
+          "dropout": 0.5,
+          "batch_size": 32,
+          "epochs": 12,
+          "seed": 42,
+          "fine_tune": true,
+          "image_size": 224,
+          "init_from_checkpoint": "/kaggle/working/Flower-Classification/checkpoints/googlenet/529aa6678696/best.pt",
+          "transform_input": true
+        },
+        "exp_id": "00bb776f8316"
+      }
+    ],
+    "strategy": "uniform_probability_average"
+  },
+  "metrics": {
+    "accuracy": 0.8965111720893767,
+    "macro_precision": 0.9038003291515591,
+    "macro_recall": 0.8705155449305683,
+    "macro_f1": 0.8813154955800282,
+    "inference_seconds": 55.22579090099862
+  }
+}

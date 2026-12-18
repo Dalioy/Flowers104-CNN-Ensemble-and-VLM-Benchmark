@@ -1,0 +1,37 @@
+{
+  "custom_cnn": {
+    "accuracy": 0.6546336206896551,
+    "macro_precision": 0.6621260596698938,
+    "macro_recall": 0.5600221357990361,
+    "macro_f1": 0.5809771787706508,
+    "inference_seconds": 32.589128933999746
+  },
+  "vgg16": {
+    "accuracy": 0.8372844827586207,
+    "macro_precision": 0.8411022008846077,
+    "macro_recall": 0.8337776457035775,
+    "macro_f1": 0.8304566731866997,
+    "inference_seconds": 20.43750736000038
+  },
+  "resnet50": {
+    "accuracy": 0.9000538793103449,
+    "macro_precision": 0.9122905737078385,
+    "macro_recall": 0.867774607198249,
+    "macro_f1": 0.883582879519727,
+    "inference_seconds": 12.292151612000453
+  },
+  "googlenet": {
+    "accuracy": 0.8464439655172413,
+    "macro_precision": 0.8624135763366887,
+    "macro_recall": 0.8128211694961465,
+    "macro_f1": 0.8271122670211822,
+    "inference_seconds": 8.021557499001574
+  },
+  "cnn_ensemble": {
+    "accuracy": 0.9075969827586207,
+    "macro_precision": 0.9257652336413902,
+    "macro_recall": 0.8966199774701145,
+    "macro_f1": 0.9075513682920924,
+    "inference_seconds": 49.31166701500115
+  }
+}

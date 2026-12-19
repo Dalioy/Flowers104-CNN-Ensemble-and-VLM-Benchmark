@@ -53,7 +53,7 @@ Default model: `Qwen/Qwen2.5-VL-3B-Instruct`.
 
 ## 6. Outputs
 
-- Checkpoints: `checkpoints/<model>/<experiment_id>/{best.pt, latest.pt, history.json}`
+- Checkpoints: `checkpoints/<model>/<experiment_id>/{best.pt, latest.pt, history.json}` {https://drive.google.com/drive/folders/12OUdwK07eaS_zxegptoC_3mlLC7m_gVS?usp=sharing}
 - Registry, split, class mapping, logs: `logs/`
 - Metrics and prediction records: `results/metrics/`, `results/predictions/`
 - Figures (curves, confusion matrices, example grids): `results/figures/`
